@@ -26,6 +26,7 @@
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[Downloads Organizer v2](https://github.com/Rifvik/downloads-organizer)** | Fast Windows downloads organizer (3.55 MB native `.exe`) with Dry-Run Preview, One-Click Undo, Real-Time Auto-Watch & System Tray | `Rust` `Tauri v2` `Python` | [Release v2.0](https://github.com/Rifvik/downloads-organizer/releases/latest) · [Repo](https://github.com/Rifvik/downloads-organizer) |
 | **[GitCard](https://github.com/Rifvik/GitCard)** | Client-side GitHub profile stats card generator with 5 themes, language charts & `@2x` PNG export | `HTML` `CSS` `JS` | [Live Demo](https://gitcard-eight.vercel.app/?u=Rifvik) · [Repo](https://github.com/Rifvik/GitCard) |
 | **[SAQI](https://github.com/Rifvik/saqi)** | Salt-smart desert irrigation tool for UAE/Gulf farms — FAO-56/29 engine, 60-day salt forecast, GIS & Gemini AI | `JS` `Leaflet` `Gemini AI` | [Live Demo](https://saqi-gamma.vercel.app) · [Repo](https://github.com/Rifvik/saqi) |
 | **[PowerMonitor](https://github.com/Rifvik/PowerMonitor)** | Modern hardware telemetry dashboard with exact sensor polling, dynamic TDP detection & electricity cost tracking | `C#` | [Repo](https://github.com/Rifvik/PowerMonitor) |
@@ -36,13 +37,14 @@
 <summary><b>🔍 Click to expand project highlights &amp; additional repositories</b></summary>
 <br />
 
+- **[Downloads Organizer v2](https://github.com/Rifvik/downloads-organizer)** — Native 3.55 MB Windows utility rewritten in Rust + Tauri v2 (alongside an upgraded PySide6 edition) with Dry-Run Preview, persisted One-Click Undo, real-time `notify` Auto-Watch, System Tray mode, safety guardrails, and Light/Dark themes ([v2.0.0 Release](https://github.com/Rifvik/downloads-organizer/releases/latest)).
 - **[GitCard](https://gitcard-eight.vercel.app/?u=Rifvik)** — Zero-backend GitHub stats card generator featuring Dark, Light, Ocean, Aurora, and Carbon themes, language byte aggregation, shareable `?u=` links, and client-side PNG export via `html2canvas`.
 - **[SAQI](https://saqi-gamma.vercel.app)** — Precision agriculture decision-support web app built for arid-region salinity management with FAO-56/FAO-29 modeling, interactive Leaflet GIS maps, offline QR/voice workflows, and Gemini AI guidance.
 - **[PowerMonitor](https://github.com/Rifvik/PowerMonitor)** — Desktop telemetry dashboard focused on accurate power draw monitoring, dynamic TDP detection, and live electricity cost estimation.
 - **[CryptoPulse](https://cryptopulse-delta.vercel.app)** — Live WebSocket streaming tracker for 300+ cryptocurrencies with real-time sparklines ([Repo](https://github.com/Rifvik/cryptopulse)).
 - **[GiriDhara](https://giridhara.vercel.app)** — Smart flash flood & landslide early warning dashboard ([Repo](https://github.com/Rifvik/giridhara)).
 - **[Stock Portfolio Tracker](https://github.com/Rifvik/stock-portfolio-tracker)** — Multi-market desktop app powered by Yahoo Finance and PySide6.
-- **More Utilities &amp; Web Apps**: [Map Explorer](https://map-explorer-app-alpha.vercel.app) ([Repo](https://github.com/Rifvik/map-explorer-app)) · [Flappy Bird](https://flappy-bird-nu-virid.vercel.app) ([Repo](https://github.com/Rifvik/flappy-bird)) · [downloads-organizer](https://github.com/Rifvik/downloads-organizer) (`Python`) · [gpu-bench-app](https://github.com/Rifvik/gpu-bench-app) (`Python`)
+- **More Utilities &amp; Web Apps**: [Map Explorer](https://map-explorer-app-alpha.vercel.app) ([Repo](https://github.com/Rifvik/map-explorer-app)) · [Flappy Bird](https://flappy-bird-nu-virid.vercel.app) ([Repo](https://github.com/Rifvik/flappy-bird)) · [gpu-bench-app](https://github.com/Rifvik/gpu-bench-app) (`Python`)
 
 </details>
 
@@ -72,7 +74,7 @@
 <br />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,py,cs,git,github,vercel,vscode" alt="Tech Stack: JavaScript, HTML, CSS, Python, C#, Git, GitHub, Vercel, VS Code" />
+  <img src="https://skillicons.dev/icons?i=rust,tauri,js,html,css,py,cs,git,github,vercel,vscode" alt="Tech Stack: Rust, Tauri, JavaScript, HTML, CSS, Python, C#, Git, GitHub, Vercel, VS Code" />
 </div>
 
 </details>
