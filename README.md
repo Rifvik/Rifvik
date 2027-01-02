@@ -3,7 +3,7 @@
 # Hi, I'm Ritvik 👋
 
 <a href="https://gitcard-eight.vercel.app/?u=Rifvik">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Building+ultra-light+Rust+%2B+Tauri+v2+desktop+%26+systems+tools;USB+HID+%C2%B7+wgpu+DX12%2FVulkan+%C2%B7+Android+DSP+%C2%B7+Real-Time+Web;CS+%40+BITS+Pilani+Dubai+%E2%80%A2+Singapore+%E2%80%A2+Shipping+practical+software" alt="Ritvik Raj Pamidi — Engineering Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=1060&height=42&lines=Building+ultra-light+Rust+%2B+Tauri+v2+desktop+%26+systems+tools;USB+HID+%C2%B7+wgpu+DX12%2FVulkan+%C2%B7+Android+DSP+%C2%B7+Real-Time+Web;Electronics+and+Computer+Engineering+%40+BITS+Pilani+Dubai+%E2%80%A2+Singapore+%E2%80%A2+Shipping+practical+software" alt="Ritvik Raj Pamidi — Engineering Tagline" />
 </a>
 
 <p>
